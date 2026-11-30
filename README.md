@@ -1,2 +1,2 @@
 # stocks-opel
-created ..26
+created 21.10.26
